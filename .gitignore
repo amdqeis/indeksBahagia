@@ -5,6 +5,8 @@
 /backend/__pycache__/
 /backend/api/__pycache__/
 /backend/*.py[cod]
+**/__pycache__/
+**/*.py[cod]
 /backend/spreadsheetarrafi-0644455bae10.json
 
 # dependencies
