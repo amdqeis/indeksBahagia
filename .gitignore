@@ -49,6 +49,16 @@
 *.tsbuildinfo
 next-env.d.ts
 
+# AI assistant & local tooling
+.agent/
+.agents/
+AGENTS.md
+CLAUDE.md
+memori.md
+
+# Python virtualenv
+backend/.venv/
+
 
 
 
